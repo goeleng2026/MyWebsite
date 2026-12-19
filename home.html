@@ -370,21 +370,55 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Go Edgeless Engineering",
-    "description": "AI-powered process engineering consultancy. Concept through detailed design, commissioning and optimisation — for coal, chemical, waste-to-energy, thermal and wastewater industries.",
-    "url": "https://goeleng.com.au/home",
-    "logo": "https://goeleng.com.au/Material/Logo_White_tran.svg",
-    "image": "https://goeleng.com.au/Material/og-image.png",
-    "telephone": "+61421555010",
-    "email": "Maz@goeleng.com.au",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Yatala",
-      "addressRegion": "QLD",
-      "addressCountry": "AU"
-    },
-    "areaServed": "AU"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://goeleng.com.au/#organization",
+        "name": "Go Edgeless Engineering",
+        "url": "https://goeleng.com.au/",
+        "logo": "https://goeleng.com.au/Material/Logo_White_tran.svg",
+        "image": "https://goeleng.com.au/Material/og-image.png",
+        "email": "maz@goeleng.com.au",
+        "telephone": "+61421555010",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Yatala",
+          "addressRegion": "QLD",
+          "addressCountry": "AU"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://goeleng.com.au/#website",
+        "name": "Go Edgeless Engineering",
+        "url": "https://goeleng.com.au/",
+        "inLanguage": "en-AU",
+        "publisher": {
+          "@id": "https://goeleng.com.au/#organization"
+        }
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://goeleng.com.au/#business",
+        "name": "Go Edgeless Engineering",
+        "description": "AI-powered process engineering consultancy. Concept through detailed design, commissioning and optimisation — for coal, chemical, waste-to-energy, thermal and wastewater industries.",
+        "url": "https://goeleng.com.au/home",
+        "logo": "https://goeleng.com.au/Material/Logo_White_tran.svg",
+        "image": "https://goeleng.com.au/Material/og-image.png",
+        "telephone": "+61421555010",
+        "email": "maz@goeleng.com.au",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Yatala",
+          "addressRegion": "QLD",
+          "addressCountry": "AU"
+        },
+        "areaServed": "AU",
+        "parentOrganization": {
+          "@id": "https://goeleng.com.au/#organization"
+        }
+      }
+    ]
   }
   </script>
   <script>if(sessionStorage.getItem('preloaderShown')){document.documentElement.classList.add('preloader-done');}</script>
